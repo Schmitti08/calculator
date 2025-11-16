@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Taschenrechner</title>
+</head>
+
+<body>
+    <div class="calculator">
+        <div class="display">
+            <!-- <input class="calc-display" id="calc-display" type="text" disabled> -->
+            <input class="calc-display" id="calc-display" readonly>
+            <button onclick="clearDisplay()" class="btn-c">C</button>
+        </div>
+        <div class="numPad">
+            <button onclick="getNumbers('7')" id="7">7</button>
+            <button onclick="getNumbers('8')" id="8">8</button>
+            <button onclick="getNumbers('9')" id="9">9</button>
+            <button onclick="addOperator('/')" class="btn-op">/</button>
+            <button onclick="getNumbers('4')" id="4">4</button>
+            <button onclick="getNumbers('5')" id="5">5</button>
+            <button onclick="getNumbers('6')" id="6">6</button>
+            <button onclick="addOperator('x')" class="btn-op">x</button>
+            <button onclick="getNumbers('1')" id="1">1</button>
+            <button onclick="getNumbers('2')" id="2">2</button>
+            <button onclick="getNumbers('3')" id="3">3</button>
+            <button onclick="addOperator('+')" class="btn-op">+</button>
+            <button onclick="getNumbers('0')" id="3" class="btn-zero">0</button>
+            <button onclick="calculate()" class="btn-result">=</button>
+            <button onclick="addOperator('-')" class="btn-op">-</button>
+        </div>
+    </div>
+    <script src="./script.js"></script>
+</body>
+
+</html>

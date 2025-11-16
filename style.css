@@ -1,0 +1,85 @@
+.calculator {
+    height: 488px;
+    width: 376px;
+    border: 1px solid black;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    padding: 8px;
+    background-color: rgb(192, 211, 192);
+    position: absolute;
+    right: 0;
+    left: 0;
+    top: 100px;
+    margin-inline: auto;
+}
+
+.display {
+    height: 98px;
+    display: flex;
+    margin-bottom: 16px;
+}
+
+.calc-display {
+    font-size: 24px;
+    text-align: right;
+    padding-right: 16px;
+}
+
+.numPad {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+button {
+    width: 90px;
+    height: 90px;
+    border: none;
+    padding-inline: 0px;
+    padding-block: 0;
+    margin-bottom: 4px;
+    margin-right: 4px;
+    border-radius: 5px;
+    background-color: white;
+    font-size: 20px;
+}
+
+button:hover {
+  /* filter: brightness(90%); */
+  background-color: rgb(233, 233, 255);
+  cursor: pointer;
+}
+
+.btn-op {
+    background-color: #dcdcdc;
+}
+
+.btn-c {
+    background-color: rgb(255, 129, 129);
+}
+
+.btn-c:hover {
+     background-color: rgb(255, 64, 96);
+}
+
+.btn-result{
+    background-color: rgb(255, 210, 126);
+}
+
+.btn-result:hover{
+    background-color: rgb(255, 192, 75);
+}
+
+input {
+    height: 90px;
+    width: 278px;
+    margin-right: 4px;
+    border: none;
+    border-radius: 5px;
+    padding: 0;
+    background-color: white;
+}
+
+.btn-zero {
+    width: 184px;
+}
